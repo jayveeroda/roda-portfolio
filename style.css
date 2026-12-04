@@ -126,6 +126,8 @@ button, input, textarea { font: inherit; }
 .btn-outline { color: var(--ink); background: var(--paper); border-color: var(--paper); }
 .btn-outline:hover { color: var(--paper); background: transparent; }
 .btn-small { min-height: 42px; padding-inline: 20px; }
+.btn-ghost { color: var(--paper); background: transparent; border-color: var(--line-strong); }
+.btn-ghost:hover { color: var(--lime); border-color: var(--lime); }
 
 /* Hero */
 .hero { padding-top: 80px; background: var(--ink); }
@@ -448,6 +450,9 @@ button, input, textarea { font: inherit; }
 .cta-card p { max-width: 760px; margin: 20px 0 0; color: #3c421b; font-size: 13px; }
 .cta-card .btn-primary { min-width: 180px; color: var(--lime); background: #4a511f; }
 .cta-card .btn-primary:hover { color: var(--ink); background: var(--paper); }
+.cta-actions { display: flex; flex-direction: column; gap: 12px; }
+.cta-card .btn-cv { min-width: 180px; color: var(--ink); background: transparent; border-color: rgba(17, 19, 15, .4); }
+.cta-card .btn-cv:hover { color: var(--lime); background: var(--ink); border-color: var(--ink); }
 
 /* Footer */
 .site-footer { color: var(--muted); background: var(--ink); }
@@ -580,6 +585,7 @@ button, input, textarea { font: inherit; }
   .timeline-item { grid-template-columns: 180px 1fr; gap: 30px; }
   .cta-card { grid-template-columns: 1fr; padding: 58px 28px; }
   .cta-card .btn { justify-self: start; }
+  .cta-actions { flex-direction: row; flex-wrap: wrap; justify-self: start; }
   .footer-grid { grid-template-columns: repeat(2, 1fr); padding-inline: 28px; }
   .copyright { padding-inline: 28px; }
   .all-projects-grid { grid-template-columns: 1fr; }
