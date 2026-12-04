@@ -7,16 +7,23 @@ document.addEventListener("DOMContentLoaded", () => {
   const navToggle = document.querySelector(".nav-toggle");
   const nav = document.querySelector(".main-nav");
 
-  navToggle?.addEventListener("click", () => {
-    const isOpen = nav.classList.toggle("open");
-    navToggle.setAttribute("aria-expanded", isOpen);
-  });
+  const setNavOpen = isOpen => {
+    nav?.classList.toggle("open", isOpen);
+    navToggle?.setAttribute("aria-expanded", String(isOpen));
+    navToggle?.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+  };
+
+  navToggle?.addEventListener("click", () => setNavOpen(!nav.classList.contains("open")));
 
   document.querySelectorAll(".main-nav a").forEach(link => {
-    link.addEventListener("click", () => {
-      nav?.classList.remove("open");
-      navToggle?.setAttribute("aria-expanded", "false");
-    });
+    link.addEventListener("click", () => setNavOpen(false));
+  });
+
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && nav?.classList.contains("open")) {
+      setNavOpen(false);
+      navToggle?.focus();
+    }
   });
 
   // Reveal animation on scroll
@@ -64,12 +71,14 @@ document.addEventListener("DOMContentLoaded", () => {
   // Back to top
   const backToTop = document.querySelector(".back-to-top");
 
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
   window.addEventListener("scroll", () => {
     backToTop?.classList.toggle("show", window.scrollY > 500);
-  });
+  }, { passive: true });
 
   backToTop?.addEventListener("click", () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
   });
 
   // Project filters on the all-projects page
