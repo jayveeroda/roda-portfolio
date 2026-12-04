@@ -364,6 +364,8 @@ button, input, textarea { font: inherit; }
   font-size: 10px;
   font-weight: 800;
 }
+.project-card-featured .project-media { box-shadow: 0 0 0 2px var(--lime); }
+.project-flag { display: inline-block; margin-bottom: 12px; padding: 6px 10px; color: var(--ink); background: var(--lime); font-size: 9px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
 .project-body { padding-top: 22px; }
 .project-body h3 { margin: 0 0 10px; color: var(--lime); font-size: clamp(25px, 3vw, 40px); letter-spacing: -.04em; }
 .project-body p { max-width: 660px; margin: 0 0 18px; color: var(--muted); font-size: 13px; line-height: 1.7; }
