@@ -1,0 +1,13 @@
+{
+  // Cloudflare Worker that serves this static portfolio.
+  // https://developers.cloudflare.com/workers/static-assets/
+  "name": "roda-portfolio",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    // Serve 404.html (with a 404 status) for unknown URLs instead of a blank page.
+    "not_found_handling": "404-page",
+    // /all-projects.html redirects to /all-projects (same as before this file existed).
+    "html_handling": "auto-trailing-slash"
+  }
+}

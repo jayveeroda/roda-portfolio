@@ -1,0 +1,8 @@
+# Files in the repo that should not be served on the website
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+README.txt
+_originals
+linkedin-cover-john-vincent-roda.png

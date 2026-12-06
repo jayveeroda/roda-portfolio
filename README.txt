@@ -38,3 +38,5 @@ SEO NOTES
 
 _originals/ holds the full-size images before compression. It is git-ignored
 and not needed on the live site.
+- wrangler.jsonc: Cloudflare Worker settings (404 page, URL handling).
+- .assetsignore: repo files that are not published to the website.
