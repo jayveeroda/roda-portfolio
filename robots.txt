@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://roda-portfolio.rodajohnvincent35.workers.dev/sitemap.xml

@@ -1,13 +1,16 @@
 JOHN VINCENT RODA - PORTFOLIO
-Live: https://jayveeroda.github.io/roda-portfolio/
+Live: https://roda-portfolio.rodajohnvincent35.workers.dev/ (main address)
+Mirror: https://jayveeroda.github.io/roda-portfolio/ (GitHub Pages; canonical tags point to the main address)
 
 FILES
 -----
 index.html          Home page (hero, capabilities, featured work, about, experience)
-all-projects.html   Full project list with category filters
+all-projects.html   Full project list (link to it as "all-projects") with category filters
 style.css           All styles
 script.js           Mobile nav, scroll reveal, active nav, back-to-top, project filters
 sitemap.xml         Page list for Google Search Console
+robots.txt          Points crawlers to the sitemap
+404.html            Shown for broken links
 images/
   profile.jpg       Portrait (900px wide, web-compressed)
   og-image.jpg      1200x630 card shown when the site is shared on LinkedIn, Facebook, etc.
@@ -27,7 +30,7 @@ SEO NOTES
 ---------
 - Each page has a canonical URL, Open Graph/Twitter tags, and index.html has
   Person structured data (JSON-LD). If the site moves to a new domain, search
-  for "jayveeroda.github.io/roda-portfolio" and replace it in both HTML files
+  for "roda-portfolio.rodajohnvincent35.workers.dev" and replace it in both HTML files, 404.html, robots.txt,
   and sitemap.xml.
 - Submit sitemap.xml in Google Search Console once after deploying.
 - Check the share preview with LinkedIn Post Inspector:
